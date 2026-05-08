@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there 👋, I'm Matheus Angelini
 
-<!--
-**matheusangelini01/matheusangelini01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+👨‍🏫 PE Teacher.
+👨‍💻 Python student on SENAI-Aluminio.
+💻 Curious about technology, programming and software development.  
+📚 Always learning new technologies and improving my skills.  
+🎯 Focused on creating efficient, scalable and impactful solutions.  
+🔥 Python enthusiast and technology lover.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+
+![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
+![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=github)
+![VS Code](https://img.shields.io/badge/-VSCode-000?&logo=visualstudiocode)
+
+
+---
+
+
+## 🌎 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-angelini-06455a2b9/)
+
+---
+
+## ⚡ Fun Fact
+
+> "Technology moves the world." – Steve Jobs
+
+---
+
+⭐ Thanks for visiting my profile!
